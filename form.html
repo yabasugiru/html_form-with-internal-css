@@ -1,0 +1,67 @@
+<html>
+
+<head>
+    <title>
+        Form
+    </title>
+    
+    <style>
+        body{
+            background-color: rgb(14, 0, 22);
+            background-image: url(images/280f1543bedc9e4b8f9bfe3752ebb45e.png);
+        }
+
+        form{
+            font-weight: bold;
+            text-align: center;
+            color: red;
+        }
+
+        #name{
+            color: red;
+        }
+
+        #email{
+            color: red;   
+        }
+
+        #age{
+            color: red;
+        }
+
+        #password{
+            color: red;
+        }
+
+        .joel{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+
+        h2{
+            color: red;
+            text-align: center;
+            font-family: cursive;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h2>
+        FORM 101
+    </h2>
+
+    <form action = "#" method="POST/PUT/PATCH/GET/DELETE">
+        <label for="name"> Name* (min 3 characters)</label><br>
+        <input type="text" id="name" name="names" class="joel" minlength="3" autocomplete="on" placeholder="Gmail Username" required><br> <br>
+        <label for="email"> Email* </label><br>
+        <input type="text" id="email" name="email" class="joel" required><br> <br>
+        <label for="age">Age (18 to 25)* :</label> <br>
+        <input type="text" id="age" name="age" min="18" max="25"><br> <br>
+        <label for="password"> Password* </label><br>
+        <input type="text" id="password" name="password" minlength="6" maxlength="25" required><br> <br>
+        <input type="checkbox" id="termsandconditions" name="termsandconditions" required>
+        <label>I agree to the terms and conditions</label><br> <br>
+        <button type="button">submit</button> <br> 
+    </form>
+</body>
+</html>
